@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 20px;
+}
+
+.title {
+  font-family: "Antic Slab", serif;
+  font-size: 36px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+/* Task №1 */
+#users li {
+  font-family: "Titillium Web", sans-serif;
+  border-radius: 12px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#users li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+#users h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+#users p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #500014;
+}
+
+#users img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffbb00;
+}
+
+
+/* Task №2 */
+#weather li {
+  font-family: "Titillium Web", sans-serif;
+  background-color: #9dfff5f0;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+  max-width: 300px;
+  margin: 10px auto;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#weather li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#weather h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+#weather p {
+  margin: 5px 0;
+  font-size: 18px;
+  color: #161616;
+}
+
+#weather span {
+  font-weight: 600;
+}
